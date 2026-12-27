@@ -1,9 +1,5 @@
 <?php
-// Al-Aqsa University - Web Development 1
-// Week 11 - Task 01: Profile Card Generator
 
-
-// ============================================================
 // TODO 1: Create an associative array of 5 people
 // ============================================================
 
@@ -41,7 +37,6 @@ $people = [
 ];
 
 
-// ============================================================
 // TODO 4: Create getCardColor() function
 // ============================================================
 
@@ -68,7 +63,6 @@ function getCardColor(string $role): string {
 }
 
 
-// ============================================================
 // TODO 2: Create renderCard() function
 // ============================================================
 
@@ -106,7 +100,6 @@ function renderCard(array $person): string {
 }
 
 
-// ============================================================
 // TODO 5: Display total count and current date
 // ============================================================
 
@@ -115,7 +108,6 @@ $totalPeople = count($people);
 $currentDate = date("F j, Y");
 
 
-// ============================================================
 // TODO 6: Search and filter people
 // ============================================================
 
